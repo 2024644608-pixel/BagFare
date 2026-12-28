@@ -25,7 +25,7 @@ public class MainActivity extends AppCompatActivity {
     TextView result;
 
     // Replace with your own GitHub repository link
-    static final String URL = "https://github.com/2024644608-pixel/BagFare.git";
+    static final String URL = "https://github.com/2024644608-pixel/BagFare";
     // Toolbar colour
     final int teal = 0xff00574f;
 
